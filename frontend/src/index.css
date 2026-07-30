@@ -1,0 +1,85 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap');
+
+/* ── DESIGN TOKENS ──────────────────────────────────────────────────────── */
+/* Palette grounded in shipping/customs paperwork, not a generic dashboard:
+   warm paper background, ink navy text, steel-blue as the working accent,
+   brick red reserved only for risk/error states, muted green for "feasible". */
+:root {
+  --paper:      #F7F6F2;
+  --paper-dim:  #EFEDE7;
+  --ink:        #16202E;
+  --muted:      #6B7280;
+  --line:       #D9D4C8;
+  --steel:      #3E5C76;
+  --steel-dim:  #E8EDF1;
+  --alert:      #A13D3D;
+  --alert-dim:  #F5E7E7;
+  --ok:         #3F6B52;
+  --ok-dim:     #E7EFEA;
+
+  --font-sans: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'IBM Plex Mono', 'Courier New', monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: 15px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 24px 80px;
+}
+
+h1, h2, h3 {
+  font-family: var(--font-sans);
+  font-weight: 600;
+  margin: 0;
+}
+
+/* small-caps section eyebrows, echoes the PDF report's own section headers
+   (KPI DASHBOARD, OPTIMISATION ANALYSIS, etc) so the on-screen results and
+   the downloaded report feel like the same system, not two different tools */
+.eyebrow {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--steel);
+}
+
+.mono {
+  font-family: var(--font-mono);
+}
+
+button {
+  font-family: var(--font-sans);
+}
+
+a {
+  color: var(--steel);
+}
+
+/* visible keyboard focus, kept even though the rest of the design is quiet */
+:focus-visible {
+  outline: 2px solid var(--steel);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

@@ -1,0 +1,39 @@
+.kb-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.kb-form textarea {
+  font-family: var(--font-sans);
+  font-size: 14px;
+  color: var(--ink);
+  padding: 10px;
+  border: 1px solid var(--line);
+  resize: vertical;
+}
+
+.kb-form textarea:focus {
+  outline: none;
+  border-color: var(--steel);
+}
+
+.kb-form .submit-btn {
+  align-self: flex-start;
+  padding: 11px 22px;
+  background: var(--ink);
+  color: var(--paper);
+  border: none;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.kb-form .submit-btn:hover:not(:disabled) {
+  background: var(--steel);
+}
+
+.kb-form .submit-btn:disabled {
+  background: var(--muted);
+  cursor: not-allowed;
+}

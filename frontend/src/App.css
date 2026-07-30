@@ -1,0 +1,83 @@
+.app-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 32px 0 20px;
+  border-bottom: 1px solid var(--line);
+}
+
+.app-title h1 {
+  font-size: 20px;
+  margin-bottom: 4px;
+}
+
+.status-pill {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--muted);
+  white-space: nowrap;
+  margin-top: 4px;
+}
+
+.status-dot {
+  width: 7px;
+  height: 7px;
+  background: var(--muted);
+  flex-shrink: 0;
+}
+
+.status-checking .status-dot {
+  background: var(--muted);
+}
+
+.status-ok .status-dot {
+  background: var(--ok);
+}
+
+.status-ok {
+  color: var(--ok);
+}
+
+.status-down .status-dot {
+  background: var(--alert);
+}
+
+.status-down {
+  color: var(--alert);
+}
+
+.tab-switcher {
+  display: flex;
+  gap: 4px;
+  margin-top: 24px;
+  border-bottom: 1px solid var(--line);
+}
+
+.tab-btn {
+  background: none;
+  border: none;
+  border-bottom: 2px solid transparent;
+  padding: 10px 4px;
+  margin-right: 28px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--muted);
+  cursor: pointer;
+  transform: translateY(1px);
+}
+
+.tab-btn:hover {
+  color: var(--ink);
+}
+
+.tab-btn.active {
+  color: var(--ink);
+  border-bottom-color: var(--steel);
+}
+
+main {
+  padding-top: 28px;
+}

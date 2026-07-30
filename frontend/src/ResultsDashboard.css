@@ -1,0 +1,131 @@
+.results-dashboard {
+  border: 1px solid var(--line);
+  background: white;
+}
+
+.subtab-switcher {
+  display: flex;
+  flex-wrap: wrap;
+  border-bottom: 1px solid var(--line);
+  background: var(--paper-dim);
+}
+
+.subtab-btn {
+  background: none;
+  border: none;
+  border-bottom: 2px solid transparent;
+  padding: 13px 18px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: 0.02em;
+  color: var(--muted);
+  cursor: pointer;
+}
+
+.subtab-btn:hover {
+  color: var(--ink);
+}
+
+.subtab-btn.active {
+  color: var(--ink);
+  background: white;
+  border-bottom-color: var(--steel);
+}
+
+.subtab-content {
+  padding: 24px;
+}
+
+.chart-block {
+  margin-bottom: 28px;
+}
+
+.chart-block:last-child {
+  margin-bottom: 0;
+}
+
+.chart-block h3 {
+  font-size: 13px;
+  color: var(--steel);
+  margin-bottom: 12px;
+}
+
+/* severity heatmap: hand-built grid, not a chart library, since it's a
+   simple count matrix over a small number of categories */
+.heatmap {
+  display: grid;
+  gap: 3px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+}
+
+.heatmap-row {
+  display: grid;
+  grid-template-columns: 90px repeat(auto-fit, minmax(50px, 1fr));
+  gap: 3px;
+  align-items: center;
+}
+
+.heatmap-label {
+  color: var(--muted);
+  text-align: right;
+  padding-right: 8px;
+}
+
+.heatmap-cell {
+  height: 34px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: 500;
+}
+
+.heatmap-col-labels {
+  display: grid;
+  grid-template-columns: 90px repeat(auto-fit, minmax(50px, 1fr));
+  gap: 3px;
+  margin-bottom: 4px;
+}
+
+.heatmap-col-labels > div {
+  text-align: center;
+  color: var(--muted);
+  font-size: 10px;
+}
+
+.graph-legend {
+  display: flex;
+  gap: 20px;
+  font-size: 12px;
+  color: var(--muted);
+  margin-bottom: 12px;
+}
+
+.legend-dot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  margin-right: 6px;
+}
+
+.sort-toggle {
+  display: flex;
+  gap: 6px;
+}
+
+.sort-btn {
+  background: none;
+  border: 1px solid var(--line);
+  padding: 5px 10px;
+  font-size: 11px;
+  font-family: var(--font-mono);
+  color: var(--muted);
+  cursor: pointer;
+}
+
+.sort-btn.active {
+  border-color: var(--steel);
+  color: var(--steel);
+  background: var(--steel-dim);
+}

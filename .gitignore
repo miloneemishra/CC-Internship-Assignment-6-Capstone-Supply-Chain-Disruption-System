@@ -1,0 +1,34 @@
+# Raw dataset excluded, the zipped version (supply_chain_incidents_enriched.zip)
+# is committed instead, since it's under GitHub's 100MB limit. Unzip it before
+# running anything, see README Setup section.
+supply_chain_incidents_enriched.csv
+
+# Large generated files, regenerate locally via phase1_embeddings.ipynb
+embeddings.npy
+faiss_index.bin
+
+# Legacy/intermediate datasets, not required to run anything, document
+# earlier pipeline stages only
+legacy code/supply_chain_incidents_1500000.csv
+legacy code/supply_chain_incidents_realistic.csv
+legacy code/supply_chain_incidents_cleaned.csv
+
+# Sample reports, kept locally, not part of the public repo
+sample reports/
+
+# Environment / secrets, never commit real keys
+.env
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Editor
+.vscode/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
